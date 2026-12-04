@@ -1,0 +1,13 @@
+# Internal evidence and screenshots: ticket keys, internal figures. Never publish.
+private/
+
+# The CV carries a phone number; keep it out of the repository.
+CV*.pdf
+
+# Local tool settings
+.claude/
+
+private/
+node_modules/
+dist/
+.DS_Store
