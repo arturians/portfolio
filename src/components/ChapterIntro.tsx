@@ -4,7 +4,7 @@ import { duration, siteOrder, type Employer } from "../content/career";
 export function ChapterIntro({ employer }: { employer: Employer }) {
   const index = siteOrder.indexOf(employer.id) + 1;
   return (
-    <header id={`job-${employer.id}`} data-job={employer.id} className="job-intro">
+    <header className="job-intro">
       <p className="job-intro__meta">
         {String(index).padStart(2, "0")} / {String(siteOrder.length).padStart(2, "0")} · {employer.period} · {duration(employer.months)}
       </p>

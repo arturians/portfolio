@@ -125,14 +125,18 @@ export function App() {
           scroll, or pick a company <span>↓</span>
         </p>
       </header>
-      <About />
+      <div className="reading-stop">
+        <About />
+      </div>
       <main>
         {siteOrder.map((id) => {
           const employer = employers.find((e) => e.id === id);
           if (!employer) return null;
           return (
             <section key={id} className="job">
-              <ChapterIntro employer={employer} />
+              <div id={`job-${id}`} data-job={id} className="reading-stop">
+                <ChapterIntro employer={employer} />
+              </div>
               {projects
                 .filter((project) => employerOf(project.id) === id)
                 .map((project) => (
